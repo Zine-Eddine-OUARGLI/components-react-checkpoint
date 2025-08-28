@@ -7,7 +7,9 @@ import "bootstrap/dist/css/bootstrap.min.css";
 
 export default function App() {
   const userName = "Zine Eddine";
-
+  //the concept here is simple: the components have arguments (className)
+  //I pass props through said argument with each className so that I update the CSS for each component separately
+  //The CSS passed is mainly bootstrap classes related, as the guidelines asked
   return (
     <div className="page-background">
       <div className="container">
